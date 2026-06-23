@@ -1,0 +1,38 @@
+/* 모바일 터치 시 생기는 파란색 하이라이트 영역 제거 */
+-webkit-tap-highlight-color: transparent;
+
+/* 텍스트 드래그 및 선택 방지 (게임 몰입도 향상) */
+* {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* 모바일 화면 스크롤 바운스 방지 */
+body {
+    touch-action: manipulation;
+}
+
+/* 네온 텍스트 효과 */
+.neon-text-green {
+    text-shadow: 0 0 8px rgba(74, 222, 128, 0.6);
+}
+.neon-text-rose {
+    text-shadow: 0 0 12px rgba(244, 63, 94, 0.7);
+}
+.neon-text-purple {
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.6), 0 0 20px rgba(236, 72, 153, 0.3);
+}
+
+/* 부드러운 오버레이 블러 트랜지션 */
+.glass-overlay {
+    background-color: rgba(6, 4, 18, 0.85);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+/* 세련된 카드 스타일 */
+.gameover-card {
+    background: rgba(11, 7, 26, 0.95);
+    border: 2px solid rgba(168, 85, 247, 0.4);
+    box-shadow: 0 10px 25px -5px rgba(168, 85, 247, 0.2);
+}
